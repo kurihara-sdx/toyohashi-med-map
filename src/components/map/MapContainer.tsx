@@ -17,11 +17,11 @@ export default function Map() {
         zoom={MAP_DEFAULT_ZOOM}
         className="h-full w-full z-0"
         zoomControl={true}
-        attributionControl={false}
+        attributionControl={true}
       >
         <TileLayer
-          attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/">CARTO</a>'
-          url="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png"
+          attribution='&copy; <a href="https://maps.gsi.go.jp/development/ichiran.html">国土地理院</a>'
+          url="https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png"
         />
         {filteredFacilities.map((facility) => (
           <HospitalMarker key={facility.id} facility={facility} />
